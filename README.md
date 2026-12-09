@@ -19,3 +19,7 @@ I build practical Python tools for document processing, computer vision, custome
 Python · FastAPI · SQLite · OpenCV · Docker · ETL · Excel automation
 
 Contact: alejoksk@gmail.com
+
+## Project demonstrations
+
+[Browser screenshots of the three flagship applications](https://github.com/fl77ex/python-automation-portfolio/actions/runs/48258145246) · [Automated tests](https://github.com/fl77ex/python-automation-portfolio/actions) · [Service descriptions](https://github.com/fl77ex/python-automation-portfolio/blob/main/MARKETPLACE.md)
