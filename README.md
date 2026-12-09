@@ -1,16 +1,21 @@
-## Hi there 👋
+# Alex K
 
-<!--
-**fl77ex/fl77ex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Developer · AI & Business Automation · Docker
 
-Here are some ideas to get you started:
+Based in Spain | English · Español · Русский
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build practical Python tools for document processing, computer vision, customer support, data extraction and reporting.
+
+## Featured portfolio
+
+- [AI Automation Studio](https://github.com/fl77ex/python-automation-portfolio/tree/main/ai-workflow-automation) — document retrieval and support workflows.
+- [AI Vision Studio](https://github.com/fl77ex/python-automation-portfolio/tree/main/ai-vision-inspection) — object detection and video tracking.
+- [Business Helpdesk](https://github.com/fl77ex/python-automation-portfolio/tree/main/business-telegram-bot) — customer support dashboard.
+
+[Explore all eight demonstration projects](https://github.com/fl77ex/python-automation-portfolio)
+
+## Available for freelance work
+
+Python · FastAPI · SQLite · OpenCV · Docker · ETL · Excel automation
+
+Contact: alejoksk@gmail.com
